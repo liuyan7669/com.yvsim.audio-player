@@ -1,0 +1,6 @@
+{
+  "name": "Yvsim.AudioPlayer.Tests.PlayMode",
+  "rootNamespace": "Yvsim.AudioPlayer.Tests",
+  "references": ["Yvsim.AudioPlayer"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

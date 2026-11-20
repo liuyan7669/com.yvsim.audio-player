@@ -1,0 +1,38 @@
+{
+  "name": "com.yvsim.audio-player",
+  "version": "1.0.0",
+  "displayName": "Audio Player",
+  "description": "基于 Unity AudioSource 的单音频播放组件，适合背景音乐、提示音、语音解说和需要播放进度反馈的界面。\n\n主要功能：\n1. 播放现有 AudioClip、Resources 音频、本地文件、StreamingAssets 相对路径或网络 URL。\n2. 提供播放、暂停、恢复、停止、播放状态及自然结束回调；新播放请求会替换旧音频并取消未完成的外部加载。\n3. 查询总时长、当前位置、采样位置和归一化进度，并订阅进度变化。\n4. 按需获取频谱和波形采样数据，供音量条、频谱图等业务界面使用。\n\n使用说明：外部音频采用完整加载，不提供边下载边播放。音频格式与网络访问受 Unity 和目标平台限制。核心包独立于 Audio Recorder 和 Inspector Groups，附带可操作的 UGUI 播放示例。",
+  "unity": "2021.3",
+  "author": {
+    "name": "Yvsim"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.unitywebrequestaudio": "1.0.0",
+    "com.unity.ugui": "1.0.0"
+  },
+  "keywords": [
+    "audio",
+    "playback",
+    "tracker"
+  ],
+  "samples": [
+    {
+      "displayName": "Audio Player Examples",
+      "description": "打开 Audio Player.unity 即可操作播放、暂停、恢复、停止和外部音频加载，观察进度、频谱及波形；未指定音频时生成测试音。场景已绑定 UGUI，并附带中文字体。",
+      "path": "Samples~/Audio Player"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liuyan7669/com.yvsim.audio-player.git"
+  },
+  "documentationUrl": "https://github.com/liuyan7669/com.yvsim.audio-player#readme",
+  "changelogUrl": "https://github.com/liuyan7669/com.yvsim.audio-player/blob/main/CHANGELOG.md",
+  "bugs": {
+    "url": "https://github.com/liuyan7669/com.yvsim.audio-player/issues"
+  },
+  "licensesUrl": "https://github.com/liuyan7669/com.yvsim.audio-player/blob/main/LICENSE.md"
+}
