@@ -69,6 +69,8 @@ player.PlayExternal("https://example.com/notice.ogg", AudioType.OGGVORBIS,
 
 设置 `SpectrumEnabled` / `OutputDataEnabled` 并订阅 `SpectrumDataChanged` / `OutputDataChanged`。
 两个开关默认关闭；开启且有订阅者时才采集。事件数组为复用的 512 元素缓冲区，需长期保存时自行复制。
+Unity 2021.3 WebGL 的 AudioSource API 支持范围有限，本包没有另接浏览器 AnalyserNode；不能依赖这些事件取得有效的频谱/波形，缓冲区可能始终为零。正常音频播放不受影响。
+平台能力参考 [Unity 2021.3 WebGL 音频说明](https://docs.unity3d.com/2021.3/Documentation/Manual/webgl-audio.html)。
 
 ## 示例与验证
 
