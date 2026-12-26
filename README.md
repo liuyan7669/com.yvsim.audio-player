@@ -5,14 +5,14 @@
 
 ## 安装与依赖
 
-当前源码版本为 **1.0.0**。Unity 最低版本为 **2021.3**。安装本地源码时：
+当前源码版本为 **1.0.1**。Unity 最低版本为 **2021.3**。安装本地源码时：
 
 1. 在 Package Manager 选择 **Add package from disk**，选择本包 `com.yvsim.audio-player/package.json`。
 2. 等待 Unity 完成依赖解析和编译。也可将本包完整目录放入工程的 `Packages/`，作为 Embedded Package。
 
 本包不依赖 Inspector Groups 或其他 Yvsim 包。所需 Unity 依赖由 `package.json` 声明并由 UPM 解析。
 AudioPlayer 使用 Unity 默认 Inspector，保留 Script 引用行；频谱与波形开关的中文悬停说明由 Unity 原生 `Tooltip` 提供。
-本包提供本地源码、Git 和 OpenUPM 安装方式；固定版本使用 `1.0.0`，具体步骤见下文。
+本包提供本地源码、Git 和 OpenUPM 安装方式；固定版本使用 `1.0.1`，具体步骤见下文。
 
 依赖 Unity Audio、UnityWebRequestAudio 和 uGUI 模块；uGUI 用于导入的示例界面。
 
@@ -98,7 +98,7 @@ Unity 2021.3 WebGL 的 AudioSource API 支持范围有限，本包没有另接�
 https://github.com/liuyan7669/com.yvsim.audio-player.git#main
 ```
 
-此地址跟随 main 分支。需要固定 1.0.0 源码时，将 `#main` 改为 `#v1.0.0`；Unity 官方依赖仍按 package.json 解析。
+此地址跟随 main 分支。需要固定 1.0.1 源码时，将 `#main` 改为 `#v1.0.1`；Unity 官方依赖仍按 package.json 解析。
 
 ## 从 OpenUPM 安装
 
@@ -108,12 +108,12 @@ https://github.com/liuyan7669/com.yvsim.audio-player.git#main
 - URL：`https://package.openupm.com`
 - Scope：`com.yvsim`
 
-然后在 Package Manager 中通过 Add package by name 输入 `com.yvsim.audio-player`，版本填 `1.0.0`。也可从 My Registries 中选择本包。声明的 Yvsim 依赖由 OpenUPM 解析，Unity 官方依赖仍由 Unity 注册表提供。
+然后在 Package Manager 中通过 Add package by name 输入 `com.yvsim.audio-player`，版本填 `1.0.1`。也可从 My Registries 中选择本包。声明的 Yvsim 依赖由 OpenUPM 解析，Unity 官方依赖仍由 Unity 注册表提供。
 
 如果已安装 OpenUPM CLI，可在工程根目录执行：
 
 ```sh
-openupm add com.yvsim.audio-player@1.0.0
+openupm add com.yvsim.audio-player@1.0.1
 ```
 
 [OpenUPM 包页面](https://openupm.com/packages/com.yvsim.audio-player/)
